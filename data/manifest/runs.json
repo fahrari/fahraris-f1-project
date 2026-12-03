@@ -1,0 +1,1822 @@
+{
+  "runs": [
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x158b4d1f0 state=finished raised KeyError>]",
+      "timestamp": "2026-11-26T02:25:19.215673+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x128c71a60 state=finished raised KeyError>]",
+      "timestamp": "2026-11-26T02:25:29.777204+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x158bff290 state=finished raised KeyError>]",
+      "timestamp": "2026-11-26T02:25:43.868913+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x158bc67b0 state=finished raised KeyError>]",
+      "timestamp": "2026-11-26T02:25:54.342294+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x158500380 state=finished raised KeyError>]",
+      "timestamp": "2026-11-26T02:26:11.650871+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14be16cf0 state=finished raised KeyError>]",
+      "timestamp": "2026-11-26T02:26:22.135032+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "Q",
+      "rows": 169,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:36:02.250229+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "R",
+      "rows": 1086,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:36:05.182346+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 20,
+      "session": "Q",
+      "rows": 172,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:36:57.671457+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 20,
+      "session": "R",
+      "rows": 1191,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:37:00.401847+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 24,
+      "session": "Q",
+      "rows": 165,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:37:16.541975+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 24,
+      "session": "R",
+      "rows": 1005,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:37:19.145777+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 1,
+      "session": "Q",
+      "rows": 109,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:21.335285+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 1,
+      "session": "R",
+      "rows": 822,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:24.191612+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 2,
+      "session": "Q",
+      "rows": 210,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:26.688714+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 2,
+      "session": "R",
+      "rows": 1040,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:29.297689+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 3,
+      "session": "Q",
+      "rows": 182,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:31.778278+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 3,
+      "session": "R",
+      "rows": 1038,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:34.551278+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 4,
+      "session": "Q",
+      "rows": 162,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:46:37.146600+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 4,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a55eb0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:46:47.512649+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 5,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a55220 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:46:57.379993+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 5,
+      "session": "R",
+      "rows": 873,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:04.628199+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 6,
+      "session": "Q",
+      "rows": 201,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:07.201945+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 6,
+      "session": "R",
+      "rows": 542,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:09.822641+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 7,
+      "session": "Q",
+      "rows": 161,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:12.319302+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 7,
+      "session": "R",
+      "rows": 1168,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:15.097827+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 8,
+      "session": "Q",
+      "rows": 267,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:17.704275+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 8,
+      "session": "R",
+      "rows": 1381,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:47:20.514306+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 9,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a54290 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:47:31.484144+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 9,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a5d430 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:47:41.299765+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 10,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a4cc20 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:47:51.069175+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 10,
+      "session": "R",
+      "rows": 1264,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:02.934966+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 11,
+      "session": "Q",
+      "rows": 194,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:05.466986+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 11,
+      "session": "R",
+      "rows": 1092,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:08.234678+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 12,
+      "session": "Q",
+      "rows": 179,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:10.815350+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 12,
+      "session": "R",
+      "rows": 787,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:13.440953+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 13,
+      "session": "Q",
+      "rows": 182,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:16.038836+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 13,
+      "session": "R",
+      "rows": 839,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:48:18.701709+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 14,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1488e2ab0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:48:29.553241+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 14,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a41700 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:48:39.308165+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 15,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a55580 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:48:49.096228+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 15,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154127f50 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:48:58.833313+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 16,
+      "session": "Q",
+      "rows": 205,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:49:05.920244+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 16,
+      "session": "R",
+      "rows": 955,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:49:08.656402+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 17,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x148a210d0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:49:19.523925+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 17,
+      "session": "R",
+      "rows": 944,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:49:22.145562+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 18,
+      "session": "Q",
+      "rows": 191,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:49:24.724254+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 18,
+      "session": "R",
+      "rows": 1206,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:49:27.386992+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 19,
+      "session": "Q",
+      "rows": 170,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:49:29.996925+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 19,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154463350 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:49:40.303754+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 20,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1544610d0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:49:50.237723+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 20,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154032810 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:50:00.010239+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 21,
+      "session": "Q",
+      "rows": 205,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:02.501475+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 21,
+      "session": "R",
+      "rows": 1212,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:05.293310+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 22,
+      "session": "Q",
+      "rows": 307,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:07.797038+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 22,
+      "session": "R",
+      "rows": 862,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:10.409142+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 23,
+      "session": "Q",
+      "rows": 248,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:12.998615+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 23,
+      "session": "R",
+      "rows": 1024,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:15.765341+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 24,
+      "session": "Q",
+      "rows": 188,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T02:50:18.279300+00:00"
+    },
+    {
+      "year": 2025,
+      "round": 24,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x154a4ef30 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T02:50:29.183888+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 2,
+      "session": "Q",
+      "rows": 213,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:39:12.586531+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 2,
+      "session": "R",
+      "rows": 878,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:39:15.221860+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 3,
+      "session": "Q",
+      "rows": 153,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:39:17.810017+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 3,
+      "session": "R",
+      "rows": 958,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:39:20.463316+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 4,
+      "session": "Q",
+      "rows": 148,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:39:22.903781+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 4,
+      "session": "R",
+      "rows": 846,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:39:26.026493+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151480bc0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:39:36.353605+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 3,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151481e20 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:39:36.377268+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x15283f710 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:39:46.107524+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x15283f8f0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:39:46.110305+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x135b05100 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:39:55.892624+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 6,
+      "session": "Q",
+      "rows": 202,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:02.953322+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 6,
+      "session": "R",
+      "rows": 1082,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:03.446628+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 6,
+      "session": "R",
+      "rows": 1082,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:05.745175+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "session": "Q",
+      "rows": 176,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:06.060019+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "session": "Q",
+      "rows": 176,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:08.305593+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "session": "R",
+      "rows": 1210,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:08.835041+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "session": "Q",
+      "rows": 254,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:40:11.460662+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1519a8260 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:19.185246+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1519720c0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:21.222126+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1518949b0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:28.958741+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151873a70 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:30.890399+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x135b78b30 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:38.731579+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151941070 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:40.703399+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fc18290 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:48.479866+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 10,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fc1b2f0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:40:50.615192+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "Q",
+      "rows": 167,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:21.691903+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "R",
+      "rows": 989,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:24.277170+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "session": "R",
+      "rows": 1194,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:27.096254+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "Q",
+      "rows": 238,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:29.711845+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "R",
+      "rows": 1205,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:32.490620+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 10,
+      "session": "Q",
+      "rows": 151,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:34.804558+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 10,
+      "session": "R",
+      "rows": 1267,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:45:37.433907+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x135306270 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:45:47.809049+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x12820ed20 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:45:57.591525+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 12,
+      "session": "Q",
+      "rows": 252,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:04.834069+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "session": "Q",
+      "rows": 202,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:06.045317+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "session": "R",
+      "rows": 1359,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:09.389473+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 12,
+      "session": "R",
+      "rows": 914,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:12.001997+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 13,
+      "session": "Q",
+      "rows": 214,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:14.606140+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 12,
+      "session": "R",
+      "rows": 914,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:16.565509+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 13,
+      "session": "R",
+      "rows": 1314,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:46:17.396056+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 13,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f42c140 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:46:26.951379+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 14,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f57e4e0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:46:27.185499+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 1,
+      "session": "Q",
+      "rows": 171,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:49:11.601831+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 1,
+      "session": "R",
+      "rows": 968,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:49:14.269914+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 2,
+      "session": "Q",
+      "rows": 224,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:49:16.857237+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 2,
+      "session": "R",
+      "rows": 900,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:49:19.522572+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 3,
+      "session": "Q",
+      "rows": 225,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:49:22.118798+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 3,
+      "session": "R",
+      "rows": 1077,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:49:24.779276+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 4,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f7c3ef0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:49:35.730531+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 4,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f7efc20 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:49:45.530630+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 5,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f78b980 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:49:55.320163+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 5,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f760770 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:50:10.999208+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 6,
+      "session": "Q",
+      "rows": 203,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:50:13.654517+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 6,
+      "session": "R",
+      "rows": 1015,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:50:16.340511+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 7,
+      "session": "Q",
+      "rows": 285,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:50:19.219883+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 7,
+      "session": "R",
+      "rows": 1172,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:50:22.042702+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 8,
+      "session": "Q",
+      "rows": 310,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:50:25.748356+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 8,
+      "session": "R",
+      "rows": 1327,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:50:28.851867+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 9,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f7c3230 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:50:39.201990+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 9,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fb1cf80 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:50:49.088407+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 10,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fa75fd0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:50:58.894629+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 10,
+      "session": "R",
+      "rows": 1297,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:07.498234+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 11,
+      "session": "Q",
+      "rows": 193,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:10.979840+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 11,
+      "session": "R",
+      "rows": 1059,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:14.887193+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 12,
+      "session": "Q",
+      "rows": 168,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:18.516396+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 12,
+      "session": "R",
+      "rows": 843,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:22.203743+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 13,
+      "session": "Q",
+      "rows": 190,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:25.695057+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 13,
+      "session": "R",
+      "rows": 1384,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:51:30.574335+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 14,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1376c0200 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:51:42.442283+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 14,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f7aea50 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:51:52.236471+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 15,
+      "session": "Q",
+      "rows": 196,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:03.989403+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 15,
+      "session": "R",
+      "rows": 989,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:06.571410+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 16,
+      "session": "Q",
+      "rows": 214,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:09.053526+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 16,
+      "session": "R",
+      "rows": 1080,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:11.818335+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 17,
+      "session": "Q",
+      "rows": 299,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:14.435642+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 17,
+      "session": "R",
+      "rows": 939,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:17.245669+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 18,
+      "session": "Q",
+      "rows": 150,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:52:19.643219+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 18,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1376ea8d0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:52:30.510201+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 19,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f756690 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:52:40.468220+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 19,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fab7800 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:52:50.380198+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 20,
+      "session": "Q",
+      "rows": 186,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:02.269121+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 20,
+      "session": "R",
+      "rows": 1131,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:04.978806+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 21,
+      "session": "Q",
+      "rows": 235,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:07.533277+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 21,
+      "session": "R",
+      "rows": 1282,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:10.331773+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 22,
+      "session": "Q",
+      "rows": 295,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:12.947703+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 22,
+      "session": "R",
+      "rows": 1377,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:15.812463+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 23,
+      "session": "Q",
+      "rows": 313,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T03:53:18.361885+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 23,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f7adf40 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:53:29.376318+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 24,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x1376eaa20 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:53:39.156132+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 24,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fd635f0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:53:48.934038+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 25,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14fd98650 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:53:58.871500+00:00"
+    },
+    {
+      "year": 2026,
+      "round": 25,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x14f6804d0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T03:54:15.302703+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "Q",
+      "rows": 169,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:44:33.799504+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 1,
+      "session": "R",
+      "rows": 1086,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:44:37.174550+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 2,
+      "session": "Q",
+      "rows": 213,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:44:40.367528+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 2,
+      "session": "R",
+      "rows": 878,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:44:43.622581+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 3,
+      "session": "Q",
+      "rows": 153,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:44:46.756435+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 3,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x152696e70 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:44:59.853728+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 4,
+      "session": "Q",
+      "rows": 148,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:45:03.156521+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 4,
+      "session": "R",
+      "rows": 846,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:45:06.387377+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "Q",
+      "rows": 167,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:45:09.530096+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "session": "R",
+      "rows": 989,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:45:12.797857+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 6,
+      "session": "Q",
+      "rows": 202,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:45:15.922033+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 6,
+      "session": "R",
+      "rows": 1082,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:45:19.261050+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f28740 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:45:29.180722+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f6e450 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:45:38.866600+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f8e1b0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:45:48.618636+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f7da00 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:45:58.403244+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "Q",
+      "rows": 238,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:46:06.159733+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "session": "R",
+      "rows": 1205,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:46:09.609188+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 10,
+      "session": "Q",
+      "rows": 151,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:46:12.738878+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 10,
+      "session": "R",
+      "rows": 1267,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:46:17.352434+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "session": "Q",
+      "rows": 202,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:46:20.603374+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "session": "R",
+      "rows": 1359,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:46:23.986535+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 12,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x15219ca40 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:46:33.696391+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 12,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f7d7c0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:46:43.468159+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 13,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x15203dfa0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:46:53.261493+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 13,
+      "session": "R",
+      "rows": 1314,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:47:06.279317+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 14,
+      "session": "Q",
+      "rows": 256,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:47:10.045171+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 14,
+      "session": "R",
+      "rows": 807,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:47:13.281651+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 15,
+      "session": "Q",
+      "rows": 190,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:47:16.386644+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 15,
+      "session": "R",
+      "rows": 1399,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:47:19.943420+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 16,
+      "session": "Q",
+      "rows": 174,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:47:23.223819+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 16,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x15216b0b0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:47:32.963991+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 17,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x139e50110 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:47:42.729315+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 17,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x13b7b9310 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:47:52.715555+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 18,
+      "session": "Q",
+      "rows": 161,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:48:05.081888+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 18,
+      "session": "R",
+      "rows": 1154,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:48:08.434410+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 19,
+      "session": "Q",
+      "rows": 181,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:48:11.602109+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 19,
+      "session": "R",
+      "rows": 1034,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:48:14.798802+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 20,
+      "session": "Q",
+      "rows": 172,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:48:17.925819+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 20,
+      "session": "R",
+      "rows": 1191,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:48:21.230514+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 21,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x15270aed0 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:48:30.953401+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 21,
+      "session": "R",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f8e060 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:48:40.887260+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 22,
+      "session": "Q",
+      "rows": 0,
+      "status": "error",
+      "error": "RetryError[<Future at 0x151f30b60 state=finished raised HTTPStatusError>]",
+      "timestamp": "2026-11-26T06:48:50.665363+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 22,
+      "session": "R",
+      "rows": 898,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:49:03.369049+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 23,
+      "session": "Q",
+      "rows": 269,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:49:06.498626+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 23,
+      "session": "R",
+      "rows": 878,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:49:09.791883+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 24,
+      "session": "Q",
+      "rows": 165,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:49:12.969949+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 24,
+      "session": "R",
+      "rows": 1005,
+      "status": "success",
+      "error": null,
+      "timestamp": "2026-11-26T06:49:16.295951+00:00"
+    }
+  ]
+}
