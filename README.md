@@ -1,4 +1,4 @@
-**🚧 This project is still a work in progress. 🚧**
+**This project is still a work in progress.**
 
 # F1 Telemetry ETL Pipeline
 
