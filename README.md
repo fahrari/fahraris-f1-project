@@ -1,3 +1,5 @@
+**🚧 This project is still a work in progress. 🚧**
+
 # F1 Telemetry ETL Pipeline
 
 Automated pipeline that ingests Formula 1 session data via FastF1, cleans anomalies, enforces cross-season schema validation, and writes partitioned Parquet files queryable with DuckDB.
