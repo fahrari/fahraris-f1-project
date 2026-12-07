@@ -24,14 +24,16 @@ class WelcomeScreen(QWidget):
         logo_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
         pixmap = QPixmap(logo_path)
         if not pixmap.isNull():
-            from PyQt6.QtGui import QImage, QColor as QC
+            import numpy as np
+            from PyQt6.QtGui import QImage
             img = pixmap.toImage().convertToFormat(QImage.Format.Format_ARGB32)
-            for y in range(img.height()):
-                for x in range(img.width()):
-                    c = QC(img.pixel(x, y))
-                    if c.red() > 160 and c.green() > 160 and c.blue() > 160:
-                        img.setPixel(x, y, 0)
-            pixmap = QPixmap.fromImage(img)
+            ptr = img.bits()
+            ptr.setsize(img.sizeInBytes())
+            arr = np.frombuffer(ptr, dtype=np.uint8).reshape((img.height(), img.width(), 4)).copy()
+            light = (arr[:, :, 2] > 160) & (arr[:, :, 1] > 160) & (arr[:, :, 0] > 160)
+            arr[light, 3] = 0
+            result = QImage(arr.tobytes(), img.width(), img.height(), QImage.Format.Format_ARGB32)
+            pixmap = QPixmap.fromImage(result)
             logo_label.setPixmap(pixmap.scaledToHeight(80, Qt.TransformationMode.SmoothTransformation))
         layout.addWidget(logo_label)
         layout.addSpacing(32)

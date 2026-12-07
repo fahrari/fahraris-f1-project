@@ -188,14 +188,16 @@ class MainWindow(QMainWindow):
         logo = QLabel()
         pixmap = QPixmap(logo_path)
         if not pixmap.isNull():
-            # Remove background: make any near-white/grey pixel transparent
+            import numpy as np
             img = pixmap.toImage().convertToFormat(QImage.Format.Format_ARGB32)
-            for y in range(img.height()):
-                for x in range(img.width()):
-                    c = QColor(img.pixel(x, y))
-                    if c.red() > 160 and c.green() > 160 and c.blue() > 160:
-                        img.setPixel(x, y, 0)
-            pixmap = QPixmap.fromImage(img)
+            ptr = img.bits()
+            ptr.setsize(img.sizeInBytes())
+            arr = np.frombuffer(ptr, dtype=np.uint8).reshape((img.height(), img.width(), 4)).copy()
+            # ARGB: indices 3=A, 2=R, 1=G, 0=B
+            light = (arr[:, :, 2] > 160) & (arr[:, :, 1] > 160) & (arr[:, :, 0] > 160)
+            arr[light, 3] = 0
+            result = QImage(arr.tobytes(), img.width(), img.height(), QImage.Format.Format_ARGB32)
+            pixmap = QPixmap.fromImage(result)
             logo.setPixmap(pixmap.scaledToHeight(36, Qt.TransformationMode.SmoothTransformation))
         else:
             logo.setText('<span style="color:#E8002D;font-weight:800;font-size:18px;">F1</span>'
